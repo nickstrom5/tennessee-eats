@@ -1,0 +1,48 @@
+{
+ "schema": 2,
+ "version": "2026-11-03.1",
+ "records_through": "2026-11-03",
+ "min_app_build": 1,
+ "files": {
+  "detail-chattanooga-southeast-tennessee": {
+   "path": "detail-chattanooga-southeast-tennessee-6c044083973c.json",
+   "sha256": "6c044083973c0b81176e03a45f6f6028c9494ffd0589306cc08534521ca6e2b6",
+   "bytes": 139625
+  },
+  "detail-knoxville-the-smokies": {
+   "path": "detail-knoxville-the-smokies-37e713329565.json",
+   "sha256": "37e713329565476a257fba090f7c7430c986d64d127d9726a4e37ce354e460a2",
+   "bytes": 205412
+  },
+  "detail-memphis-west-tennessee": {
+   "path": "detail-memphis-west-tennessee-0311b8fc7c57.json",
+   "sha256": "0311b8fc7c578c1341811baa901a06e4defd4ebe4b2229ea2bed2efae0663dc4",
+   "bytes": 181574
+  },
+  "detail-nashville-middle-tennessee": {
+   "path": "detail-nashville-middle-tennessee-dbbe2751b878.json",
+   "sha256": "dbbe2751b878567bb856849b2559762e6c620b0aeda1076141afbc89c1cc38d5",
+   "bytes": 490450
+  },
+  "detail-tri-cities-northeast-tennessee": {
+   "path": "detail-tri-cities-northeast-tennessee-694f52296e6c.json",
+   "sha256": "694f52296e6ca936d85f4fcb685083cc4514caeb438e9026b5c170da812cb708",
+   "bytes": 67855
+  },
+  "places": {
+   "path": "places-aab746f5a414.json",
+   "sha256": "aab746f5a414440c46a229cc4ad65330c89e56c85c7ca75312792d07b5eaba51",
+   "bytes": 2559903
+  },
+  "state": {
+   "path": "state-d233c52b3b2c.json",
+   "sha256": "d233c52b3b2c347da9aa43a4314c7501490f9a7311779772bd9a48855273daaa",
+   "bytes": 12367
+  }
+ },
+ "counts": {
+  "places": 15305,
+  "restaurants": 14856,
+  "bytes": 3657186
+ }
+}
